@@ -1,16 +1,15 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Threading;
+using Project_Managemant_System.Models;
 
-namespace Project_Managemant_Systeam
+namespace Project_Managemant_System.Services
 {
-    internal class Menu_Item
+    internal class MenuManager // Раніше: Menu_Item
     {
-        public List<(string Name, decimal Price)> items = new List<(string, decimal)>(); // тепер пустий список
-
-        public void ShowMenu(Order_List orders)
+        public static void ShowMenu(Menu menu, Receipt currentReceipt)
         {
-            if (items.Count == 0)
+            if (menu.items.Count == 0)
             {
                 Console.ForegroundColor = ConsoleColor.Red;
                 Console.WriteLine("⚠️ Меню порожнє!");
@@ -27,9 +26,9 @@ namespace Project_Managemant_Systeam
                 Console.WriteLine("📋 МЕНЮ:");
                 Console.ResetColor();
 
-                for (int i = 0; i < items.Count; i++)
+                for (int i = 0; i < menu.items.Count; i++)
                 {
-                    Console.WriteLine($"{i + 1}. {items[i].Name} — {items[i].Price} грн");
+                    Console.WriteLine($"{i + 1}. {menu.items[i]}");
                 }
 
                 Console.WriteLine("\nВведіть номер позиції або 0 для виходу:");
@@ -39,18 +38,20 @@ namespace Project_Managemant_Systeam
                 if (choice == "0")
                     break;
 
-                if (int.TryParse(choice, out int index) && index > 0 && index <= items.Count)
+                if (int.TryParse(choice, out int index) && index > 0 && index <= menu.items.Count)
                 {
-                    var selected = items[index - 1];
-                    Console.Write($"Додати '{selected.Name}' у замовлення? (+/-): ");
-                    string confirm = Console.ReadLine();
-
-                    if (confirm == "+")
+                    var selected = menu.items[index - 1];
+                    Console.Write($"Скільки '{selected.Name}' додати?: ");
+                    if (int.TryParse(Console.ReadLine(), out int quantity) && quantity > 0)
                     {
-                        orders.AddOrder(selected.Name, selected.Price);
+                        ReceiptService.AddOrder(new Order(selected, quantity), currentReceipt);
                         Console.ForegroundColor = ConsoleColor.Green;
-                        Console.WriteLine($"✅ '{selected.Name}' додано до замовлення!");
+                        Console.WriteLine($"✅ '{selected.Name}' ×{quantity} додано до замовлення!");
                         Console.ResetColor();
+                    }
+                    else
+                    {
+                        Console.WriteLine("❌ Невірна кількість!");
                     }
                 }
                 else
@@ -68,7 +69,7 @@ namespace Project_Managemant_Systeam
         }
 
         //Управління меню
-        public void ManageMenu()
+        public static void ManageMenu(Menu menu)
         {
             bool back = false;
             while (!back)
@@ -88,13 +89,13 @@ namespace Project_Managemant_Systeam
                 switch (input)
                 {
                     case "1":
-                        AddItem();
+                        AddItem(menu);
                         break;
                     case "2":
-                        EditItem();
+                        EditItem(menu);
                         break;
                     case "3":
-                        RemoveItem();
+                        RemoveItem(menu);
                         break;
                     case "0":
                         back = true;
@@ -107,14 +108,14 @@ namespace Project_Managemant_Systeam
             }
         }
 
-        private void AddItem()
+        private static void AddItem(Menu menu)
         {
             Console.Write("Введіть назву позиції: ");
             string name = Console.ReadLine();
             Console.Write("Введіть ціну: ");
             if (decimal.TryParse(Console.ReadLine(), out decimal price))
             {
-                items.Add((name, price));
+                menu.items.Add(new MenuItem(name, price));
                 Console.WriteLine("✅ Позицію додано!");
             }
             else
@@ -122,61 +123,61 @@ namespace Project_Managemant_Systeam
             Pause();
         }
 
-        private void EditItem()
+        private static void EditItem(Menu menu)
         {
-            ShowAllItems();
-            if (items.Count == 0) { Pause(); return; }
+            ShowAllItems(menu);
+            if (menu.items.Count == 0) { Pause(); return; }
 
             Console.Write("Введіть номер позиції для редагування: ");
-            if (int.TryParse(Console.ReadLine(), out int index) && index > 0 && index <= items.Count)
+            if (int.TryParse(Console.ReadLine(), out int index) && index > 0 && index <= menu.items.Count)
             {
                 Console.Write("Нова назва: ");
                 string name = Console.ReadLine();
                 Console.Write("Нова ціна: ");
                 if (decimal.TryParse(Console.ReadLine(), out decimal price))
                 {
-                    items[index - 1] = (name, price);
+                    menu.items[index - 1] = new MenuItem(name, price);
                     Console.WriteLine("✅ Позицію оновлено!");
                 }
             }
             Pause();
         }
 
-        private void RemoveItem()
+        private static void RemoveItem(Menu menu)
         {
-            ShowAllItems();
-            if (items.Count == 0) { Pause(); return; }
+            ShowAllItems(menu);
+            if (menu.items.Count == 0) { Pause(); return; }
 
             Console.Write("Введіть номер позиції для видалення: ");
-            if (int.TryParse(Console.ReadLine(), out int index) && index > 0 && index <= items.Count)
+            if (int.TryParse(Console.ReadLine(), out int index) && index > 0 && index <= menu.items.Count)
             {
-                items.RemoveAt(index - 1);
+                menu.items.RemoveAt(index - 1);
                 Console.WriteLine("🗑️ Позицію видалено!");
             }
             Pause();
         }
 
-        private void ShowAllItems()
+        private static void ShowAllItems(Menu menu)
         {
             Console.Clear();
             Console.ForegroundColor = ConsoleColor.Yellow;
             Console.WriteLine("📋 ПОТОЧНЕ МЕНЮ:");
             Console.ResetColor();
 
-            if (items.Count == 0)
+            if (menu.items.Count == 0)
             {
                 Console.WriteLine("Меню порожнє!");
                 return;
             }
 
-            for (int i = 0; i < items.Count; i++)
+            for (int i = 0; i < menu.items.Count; i++)
             {
-                Console.WriteLine($"{i + 1}. {items[i].Name} — {items[i].Price} грн");
+                Console.WriteLine($"{i + 1}. {menu.items[i]}");
             }
             Console.WriteLine();
         }
 
-        private void Pause()
+        private static void Pause()
         {
             Console.WriteLine("\nНатисніть будь-яку клавішу...");
             Console.ReadKey();
