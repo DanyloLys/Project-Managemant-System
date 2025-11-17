@@ -1,12 +1,50 @@
 {
   "items": [
     {
-      "Name": "test1",
-      "Price": 10
+      "Id": "00000000-0000-0000-0000-000000000000",
+      "Name": "item-test1",
+      "Price": 150,
+      "CostPrice": 100,
+      "Tags": [
+        {
+          "Id": "06878884-d206-4d79-a130-baa0c51fd764",
+          "Name": "tag1-tt"
+        }
+      ],
+      "IsBlocked": false,
+      "IsPriority": false
     },
     {
-      "Name": "test2",
-      "Price": 20
+      "Id": "00000000-0000-0000-0000-000000000000",
+      "Name": "item-test2",
+      "Price": 328,
+      "CostPrice": 200,
+      "Tags": [
+        {
+          "Id": "83751a47-e7a8-4327-a692-79afe823c48c",
+          "Name": "tag2-tt"
+        }
+      ],
+      "IsBlocked": false,
+      "IsPriority": false
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000000",
+      "Name": "test-item3",
+      "Price": 22,
+      "CostPrice": 5,
+      "Tags": [
+        {
+          "Id": "83751a47-e7a8-4327-a692-79afe823c48c",
+          "Name": "tag2-tt"
+        },
+        {
+          "Id": "06878884-d206-4d79-a130-baa0c51fd764",
+          "Name": "tag1-tt"
+        }
+      ],
+      "IsBlocked": false,
+      "IsPriority": true
     }
   ]
 }

@@ -37,7 +37,9 @@ namespace Project_Managemant_System
             menu = DataRepository.LoadFromJson<Menu>("data/menu.json");
             currentReceipt = DataRepository.LoadFromJson<Receipt>("data/currentReceipt.json");
             ReceiptList.AllReceipts = DataRepository.LoadFromJson<List<Receipt>>("data/receiptList.json");
-
+            UsersList.AllWaiters = DataRepository.LoadFromJson<List<Waiter>>("data/waiters.json");
+            TagList.Tags = DataRepository.LoadFromJson<List<Tag>>("data/tags.json");
+            
             Console.Title = "💠 Система управління замовленнями";
             Console.OutputEncoding = Encoding.UTF8;
             Console.CursorVisible = false;
@@ -49,18 +51,23 @@ namespace Project_Managemant_System
             {
                 Console.Clear();
                 Console.ForegroundColor = ConsoleColor.Cyan;
-                Console.WriteLine("╔══════════════════════════════════════════════════╗");
-                Console.WriteLine("║       💠 СИСТЕМА УПРАВЛІННЯ ЗАМОВЛЕННЯМИ 💠      ║");
-                Console.WriteLine("╠══════════════════════════════════════════════════╣");
-                Console.WriteLine("║  1. Меню                                         ║");
-                Console.WriteLine("║  2. Поточне замовлення                           ║");
-                Console.WriteLine("║  3. Історія чеків                                ║");
-                Console.WriteLine("║  4. Редагувати чек                               ║");
-                Console.WriteLine("║  5. Створити чек                                 ║");
-                Console.WriteLine("║  6. Управління меню                              ║");
-                Console.WriteLine("║  7. Статистика                                   ║");
-                Console.WriteLine("║  0. Вихід                                        ║");
-                Console.WriteLine("╚══════════════════════════════════════════════════╝");
+                Console.WriteLine("╔═══════════════════════════════════════════════════╗");
+                Console.WriteLine("║       💠 СИСТЕМА УПРАВЛІННЯ ЗАМОВЛЕННЯМИ 💠       ║");
+                Console.WriteLine("╠═══════════════════════════════════════════════════╣");
+                Console.WriteLine("║   1. Меню                                         ║");
+                Console.WriteLine("║   2. Поточне замовлення                           ║");
+                Console.WriteLine("║   3. Історія чеків                                ║");
+                Console.WriteLine("║   4. Редагувати чек                               ║");
+                Console.WriteLine("║   5. Створити чек                                 ║");
+                Console.WriteLine("║   6. Управління меню                              ║");
+                Console.WriteLine("║   7. Статистика                                   ║");
+                Console.WriteLine("║   8. Статистика по столикам                       ║");
+                Console.WriteLine("║   9. Керування офіціантами                        ║");
+                Console.WriteLine("║  10. Керування тегами меню                        ║");
+                Console.WriteLine("║  11. Статистика по позиціям меню                  ║");
+                Console.WriteLine("║  12. Статистика по офіціантам                     ║");
+                Console.WriteLine("║   0. Вихід                                        ║");
+                Console.WriteLine("╚═══════════════════════════════════════════════════╝");
                 Console.ResetColor();
                 Console.Write("\n👉 Оберіть пункт меню: ");
                 string input = Console.ReadLine();
@@ -82,7 +89,7 @@ namespace Project_Managemant_System
                         ReceiptService.EditReceipt();
                         break;
                     case "5":
-                        if (ReceiptService.CreateReceipt(currentReceipt)) currentReceipt = new Receipt();
+                        if (ReceiptService.CreateReceipt(currentReceipt, WaiterService.ChooseWaiter())) currentReceipt = new Receipt();
                         break;
                     case "6":
                         MenuManager.ManageMenu(menu);
@@ -93,10 +100,24 @@ namespace Project_Managemant_System
                     case "8":
                         StatiscticService.ShowTableStatistic(StatiscticService.ChousePeriod());
                         break;
+                    case "9":
+                        WaiterService.ActionsWithWaiters();
+                        break;
+                    case "10":
+                        TagService.ManageTag(menu);
+                        break;
+                    case "11":
+                        StatiscticService.MenuItemStatistic(StatiscticService.ChousePeriod(), menu);
+                        break;
+                    case "12":
+                        StatiscticService.WaiterStatistic(StatiscticService.ChousePeriod(), WaiterService.ChooseWaiter());
+                        break;
                     case "0":
                         DataRepository.SaveToJson(menu, "data/menu.json");
                         DataRepository.SaveToJson(currentReceipt, "data/currentReceipt.json");
                         DataRepository.SaveToJson(ReceiptList.AllReceipts, "data/receiptList.json");
+                        DataRepository.SaveToJson(UsersList.AllWaiters, "data/waiters.json");
+                        DataRepository.SaveToJson(TagList.Tags, "data/tags.json");
 
                         exit = true;
                         Console.ForegroundColor = ConsoleColor.Yellow;

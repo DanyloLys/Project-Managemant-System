@@ -1,99 +1,100 @@
 [
   {
-    "Id": "d3bc4bfe-4ca7-4f49-9c64-c256c4a71097",
-    "CreatedAt": "2025-10-22T23:25:22.9338139+03:00",
-    "ClosedAt": "2025-10-23T18:23:08.1824455+03:00",
+    "Id": "7e1f8f2d-ad06-4507-b0b4-187ca20cd6b6",
+    "CreatedAt": "2025-11-15T20:46:04.1817705+02:00",
+    "ClosedAt": "2025-11-15T21:18:30.0180268+02:00",
     "Closed": true,
     "Orders": [
       {
         "Item": {
-          "Name": "test1",
-          "Price": 10
+          "Id": "00000000-0000-0000-0000-000000000000",
+          "Name": "test-item3",
+          "Price": 22,
+          "CostPrice": 5,
+          "Tags": [
+            {
+              "Id": "83751a47-e7a8-4327-a692-79afe823c48c",
+              "Name": "tag2-tt"
+            },
+            {
+              "Id": "06878884-d206-4d79-a130-baa0c51fd764",
+              "Name": "tag1-tt"
+            }
+          ],
+          "IsBlocked": false,
+          "IsPriority": true
         },
-        "Quantity": 20,
+        "Quantity": 10,
         "OrderStatus": 2,
         "StatusHistory": [
           {}
         ],
-        "TotalPrice": 200
-      }
-    ],
-    "TableNumber": 10
-  },
-  {
-    "Id": "42b1699b-15e3-4fd7-9820-c7174fb86d82",
-    "CreatedAt": "2025-10-23T18:23:08.9120247+03:00",
-    "ClosedAt": "2025-10-23T19:41:50.9469836+03:00",
-    "Closed": true,
-    "Orders": [
-      {
-        "Item": {
-          "Name": "test1",
-          "Price": 10
-        },
-        "Quantity": 20,
-        "OrderStatus": 2,
-        "StatusHistory": [
-          {}
-        ],
-        "TotalPrice": 200
+        "TotalPrice": 220
       },
       {
         "Item": {
-          "Name": "test2",
-          "Price": 20
+          "Id": "00000000-0000-0000-0000-000000000000",
+          "Name": "item-test1",
+          "Price": 150,
+          "CostPrice": 100,
+          "Tags": [
+            {
+              "Id": "06878884-d206-4d79-a130-baa0c51fd764",
+              "Name": "tag1-tt"
+            }
+          ],
+          "IsBlocked": false,
+          "IsPriority": false
         },
         "Quantity": 1,
-        "OrderStatus": 3,
+        "OrderStatus": 2,
         "StatusHistory": [
           {}
         ],
-        "TotalPrice": 20
+        "TotalPrice": 150
       }
     ],
-    "TableNumber": 1
+    "TableNumber": 10,
+    "Waiter": {
+      "Id": "a8845fad-b735-4c37-b14a-07a0e5e321b7",
+      "Name": "\u041C\u0430\u0440?\u044F"
+    },
+    "ActualPayment": 410
   },
   {
-    "Id": "e2955d35-4e98-46f9-b161-53996c4c080e",
-    "CreatedAt": "2025-10-23T19:41:51.8512643+03:00",
-    "ClosedAt": "2025-11-02T15:01:10.5381626+02:00",
+    "Id": "290c4cba-4c02-4845-b73e-f1c1be7c4d75",
+    "CreatedAt": "2025-11-15T21:18:38.4583618+02:00",
+    "ClosedAt": "2025-11-15T21:19:30.9853886+02:00",
     "Closed": true,
     "Orders": [
       {
         "Item": {
-          "Name": "test2",
-          "Price": 20
+          "Id": "00000000-0000-0000-0000-000000000000",
+          "Name": "item-test2",
+          "Price": 328,
+          "CostPrice": 200,
+          "Tags": [
+            {
+              "Id": "83751a47-e7a8-4327-a692-79afe823c48c",
+              "Name": "tag2-tt"
+            }
+          ],
+          "IsBlocked": false,
+          "IsPriority": false
         },
         "Quantity": 2,
         "OrderStatus": 2,
         "StatusHistory": [
           {}
         ],
-        "TotalPrice": 40
+        "TotalPrice": 656
       }
     ],
-    "TableNumber": 1
-  },
-  {
-    "Id": "7777ece1-0f7d-4ddf-920c-42041da050ee",
-    "CreatedAt": "2025-11-02T15:01:13.8663108+02:00",
-    "ClosedAt": "2025-11-03T21:01:33.7456993+02:00",
-    "Closed": true,
-    "Orders": [
-      {
-        "Item": {
-          "Name": "test2",
-          "Price": 20
-        },
-        "Quantity": 1000,
-        "OrderStatus": 2,
-        "StatusHistory": [
-          {},
-          {}
-        ],
-        "TotalPrice": 20000
-      }
-    ],
-    "TableNumber": 1
+    "TableNumber": 11,
+    "Waiter": {
+      "Id": "95b85d46-56da-4fd8-b2fc-643a5c8823bd",
+      "Name": "\u041E\u043B\u0435\u0433"
+    },
+    "ActualPayment": 700
   }
 ]
