@@ -27,7 +27,7 @@ namespace Project_Managemant_System.Services
             }
 
             Console.WriteLine("🧾 Введіть №Столика (або 0 для замовлень з собою)");
-            if (int.TryParse(Console.ReadLine(), out int tableNumber))
+            if (int.TryParse(Console.ReadLine(), out int tableNumber) && tableNumber > 0)
             {
                 receipt.TableNumber = tableNumber;
                 ReceiptList.AllReceipts.Add(receipt);
@@ -189,29 +189,6 @@ namespace Project_Managemant_System.Services
                 }
                 Console.ReadKey();
             }
-        }
-
-        public static void ShowReceiptStatistic(DateTime date)
-        {
-            decimal income = 0;
-            int closedReceip = 0;
-            foreach (Receipt receipt in ReceiptList.AllReceipts)
-            {
-                if (receipt.Closed && receipt.ClosedAt.Date == date.Date)
-                {
-                    closedReceip++;
-
-                    foreach (Order order in receipt.Orders)
-                    {
-                        if (order.OrderStatus == Status.Submitted)
-                            income += order.TotalPrice;
-                    }
-
-                }
-            }
-            Console.WriteLine($"Сьогодні закрито замовлень: {closedReceip}");
-            Console.WriteLine($"Заробіток за сьогодні становить: {income} грн.");
-            Console.ReadKey();
         }
 
         public static decimal TotalSum(Receipt receipt)

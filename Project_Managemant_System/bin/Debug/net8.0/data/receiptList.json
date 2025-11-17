@@ -34,7 +34,6 @@
         "Quantity": 20,
         "OrderStatus": 2,
         "StatusHistory": [
-          {},
           {}
         ],
         "TotalPrice": 200
@@ -47,10 +46,52 @@
         "Quantity": 1,
         "OrderStatus": 3,
         "StatusHistory": [
-          {},
           {}
         ],
         "TotalPrice": 20
+      }
+    ],
+    "TableNumber": 1
+  },
+  {
+    "Id": "e2955d35-4e98-46f9-b161-53996c4c080e",
+    "CreatedAt": "2025-10-23T19:41:51.8512643+03:00",
+    "ClosedAt": "2025-11-02T15:01:10.5381626+02:00",
+    "Closed": true,
+    "Orders": [
+      {
+        "Item": {
+          "Name": "test2",
+          "Price": 20
+        },
+        "Quantity": 2,
+        "OrderStatus": 2,
+        "StatusHistory": [
+          {}
+        ],
+        "TotalPrice": 40
+      }
+    ],
+    "TableNumber": 1
+  },
+  {
+    "Id": "7777ece1-0f7d-4ddf-920c-42041da050ee",
+    "CreatedAt": "2025-11-02T15:01:13.8663108+02:00",
+    "ClosedAt": "2025-11-03T21:01:33.7456993+02:00",
+    "Closed": true,
+    "Orders": [
+      {
+        "Item": {
+          "Name": "test2",
+          "Price": 20
+        },
+        "Quantity": 1000,
+        "OrderStatus": 2,
+        "StatusHistory": [
+          {},
+          {}
+        ],
+        "TotalPrice": 20000
       }
     ],
     "TableNumber": 1
