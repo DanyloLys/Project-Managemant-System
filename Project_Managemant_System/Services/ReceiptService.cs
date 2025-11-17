@@ -17,7 +17,7 @@ namespace Project_Managemant_System.Services
             receipt.Orders.Add(order);
         }
 
-        public static bool CreateReceipt(Receipt receipt)
+        public static bool CreateReceipt(Receipt receipt, Waiter waiter)
         {
             if (receipt.Orders.Count == 0)
             {
@@ -26,10 +26,18 @@ namespace Project_Managemant_System.Services
                 return false;
             }
 
+            if (waiter == null)
+            {
+                Console.WriteLine("⚠️ Офіціант не обраний");
+                Console.ReadKey();
+                return false;
+            }
+
             Console.WriteLine("🧾 Введіть №Столика (або 0 для замовлень з собою)");
             if (int.TryParse(Console.ReadLine(), out int tableNumber) && tableNumber > 0)
             {
                 receipt.TableNumber = tableNumber;
+                receipt.Waiter = waiter;
                 ReceiptList.AllReceipts.Add(receipt);
                 receipt.ClosedAt = DateTime.Now;
                 Console.WriteLine("✅ Чек створено! Переглянути існуючі чеки можна в розділі 'Історії замовлень'.");
@@ -126,7 +134,13 @@ namespace Project_Managemant_System.Services
             {
                 var r = ReceiptList.AllReceipts[i];
 
-                Console.WriteLine($"{i + 1}. {r.CreatedAt:g} — {(r.TableNumber == 0 ? "Замовлення з собою" : "Столик №:" + r.TableNumber)} — {(r.Closed ? $"✅ Закрито об {r.ClosedAt}" : "🕓 Відкрито")} — {TotalSum(r)} грн");
+                Console.WriteLine(
+                    $"{i + 1}. {r.CreatedAt:g} — " +
+                    $"{(r.TableNumber == 0 ? "Замовлення з собою" : "Столик №:" + r.TableNumber)} — " +
+                    $"{(r.Closed ? $"✅ Закрито об {r.ClosedAt}" : "🕓 Відкрито")} — " +
+                    $"Замовлення: {TotalSum(r)} грн. " +
+                    $"{(r.Closed ? $"Чайові: {r.ActualPayment - TotalSum(r)} грн." : "")}"
+                );
             }
         }
 
@@ -154,11 +168,29 @@ namespace Project_Managemant_System.Services
                     if (canClose)
                     {
                         Console.Write("Закрити чек? (+/-): ");
-                        string confirm = Console.ReadLine();
-                        if (confirm == "+")
+                        var confirm = Console.ReadKey().KeyChar;
+                        if (confirm == '+' || confirm == '=')
                         {
-                            receipt.Closed = true;
-                            Console.WriteLine("✅ Чек закрито!");
+                            Console.WriteLine($"\nСума до сплати: {TotalSum(receipt)} грн.");
+                            Console.Write("Введіть фактичну оплату: ");
+
+                            if (Decimal.TryParse(Console.ReadLine(), out decimal actualPayment))
+                            {
+                                if (actualPayment >= TotalSum(receipt))
+                                {
+                                    receipt.ActualPayment = actualPayment;
+                                    receipt.Closed = true;
+                                    Console.WriteLine("✅ Чек закрито!");
+                                }
+                                else
+                                {
+                                    Console.WriteLine("❌ Фактична сума оплати не може бути меншою за суму до сплати!");
+                                }
+                            }
+                            else
+                            {
+                                Console.WriteLine("❌ Некоректне введення!");
+                            }
                         }
                     }
                 }

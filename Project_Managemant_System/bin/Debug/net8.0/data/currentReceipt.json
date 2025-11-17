@@ -1,8 +1,10 @@
 {
-  "Id": "ce6b4f3c-33f1-4e48-ad7a-97a248a65670",
-  "CreatedAt": "2025-11-03T21:01:34.5862592+02:00",
-  "ClosedAt": "2025-11-03T21:01:34.5862647+02:00",
+  "Id": "d7ab2daa-584e-41bb-9264-4e31ed01baed",
+  "CreatedAt": "2025-11-15T21:19:31.9060854+02:00",
+  "ClosedAt": "2025-11-15T21:19:31.9061879+02:00",
   "Closed": false,
   "Orders": [],
-  "TableNumber": 0
+  "TableNumber": 0,
+  "Waiter": null,
+  "ActualPayment": 0
 }

@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Diagnostics;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -89,6 +90,8 @@ namespace Project_Managemant_System.Services
                 }
 
                 decimal income = 0;
+                decimal priceReceipt = 0;
+                decimal costPriceReceipt = 0;
                 int closedReceip = 0;
                 foreach (Receipt receipt in ReceiptList.AllReceipts)
                 {
@@ -96,17 +99,25 @@ namespace Project_Managemant_System.Services
                     {
                         closedReceip++;
 
+                        priceReceipt += receipt.ActualPayment;
+
                         foreach (Order order in receipt.Orders)
                         {
                             if (order.OrderStatus == Status.Submitted)
+                            {
                                 income += order.TotalPrice;
-                        }
+                                costPriceReceipt += order.Item.CostPrice * order.Quantity;
+                            }
 
+                        }
                     }
                 }
-                Console.WriteLine(period == Period.Day? $"Статистика за {endDate:yyyy-MM-dd}" : $"Статистика від {startDate:yyyy-MM-dd} до {endDate:yyyy-MM-dd}");
-                Console.WriteLine($"Закрито замовлень: {closedReceip}");
-                Console.WriteLine($"Заробіток становить: {income} грн.");
+                Console.WriteLine(period == Period.Day ? $"\nСтатистика за {endDate:yyyy-MM-dd}" : $"\nСтатистика від {startDate:yyyy-MM-dd} до {endDate:yyyy-MM-dd}");
+                Console.WriteLine($"{"Закрито замовлень:",-24} {closedReceip}");
+                Console.WriteLine($"{"Отримана сума:",-24} {priceReceipt} грн.");
+                Console.WriteLine($"{"Чайові офіціантів:",-24} {priceReceipt - income} грн.");
+                Console.WriteLine($"{"Собівартість замовлень:",-24} {costPriceReceipt} грн.");
+                Console.WriteLine($"{"Заробіток становить:",-24} {income - costPriceReceipt} грн.");
                 Console.ReadKey();
             }
             else
@@ -195,6 +206,193 @@ namespace Project_Managemant_System.Services
             }
         }
 
+        public static void MenuItemStatistic(Period? period, Menu menu)
+        {
+            if (period == null)
+            {
+                Console.WriteLine("Дія не може бути виконана через некоректний період");
+                Thread.Sleep(1000);
+                return;
+            }
+
+            Console.WriteLine("Введіть кінцеву дату:");
+            Console.WriteLine("Можливі формати: РРРР-ММ-ДД | ДД-ММ-РРРР | РРРР.ММ.ДД | ДД.ММ.РРРР");
+            Console.Write("\n👉 Ваша дата: ");
+
+            DateTime endDate;
+            while (!DateTime.TryParse(Console.ReadLine()?.Trim(), out endDate))
+            {
+                Console.WriteLine("❌ Невірний формат дати! Спробуйте ще раз (наприклад: 2025-11-02 або 02.11.2025): ");
+            }
+
+            DateTime startDate;
+
+            switch (period)
+            {
+                case Period.Day:
+                    startDate = endDate;
+                    break;
+                case Period.Week:
+                    startDate = endDate.AddDays(-7);
+                    break;
+                case Period.Month:
+                    startDate = endDate.AddMonths(-1);
+                    break;
+                case Period.Quarter:
+                    startDate = endDate.AddMonths(-3);
+                    break;
+                case Period.Year:
+                    startDate = endDate.AddYears(-1);
+                    break;
+                default:
+                    startDate = endDate;
+                    break;
+            }
+
+            MenuManager.ShowAllItems(menu);
+
+            Console.Write("\nОберіть позицію для перегляду статистики (або 0 для виходу): ");
+
+            if (!int.TryParse(Console.ReadLine(), out int index))
+            {
+                Console.WriteLine("\n❌ Негоректне введення позиції!");
+                Thread.Sleep(1000);
+                return;
+            }
+
+            if (index == 0)
+            {
+                Thread.Sleep(1000);
+                return;
+            }
+
+            if (index < 1 || index > menu.items.Count)
+            {
+                Console.WriteLine("\n❌ Позиції з таким номером не існує!");
+                Thread.Sleep(1000);
+                return;
+            }
+
+            var item = menu.items[index - 1];
+
+            decimal price = 0;
+            decimal costPrice = 0;
+            int itemCount = 0;
+
+            foreach (Receipt receipt in ReceiptList.AllReceipts)
+            {
+                if (receipt == null) continue;
+
+                if (receipt.ClosedAt.Date < startDate.Date || receipt.ClosedAt.Date > endDate.Date)
+                    continue;
+
+                foreach (Order order in receipt.Orders)
+                {
+                    if (order == null) continue;
+
+                    if (order.Item.Name == item.Name)
+                    {
+                        itemCount += order.Quantity;
+                        price += order.Item.Price * order.Quantity;
+                        costPrice += order.Item.CostPrice * order.Quantity;
+                    }
+                }
+            }
+
+            Console.Clear();
+            Console.WriteLine($"СТАТИСТИКА ПО ПОЗИЦІЇ '{item.Name}'");
+            Console.WriteLine(period == Period.Day
+                ? $"\nСтатистика за {endDate:yyyy-MM-dd}"
+                : $"\nСтатистика від {startDate:yyyy-MM-dd} до {endDate:yyyy-MM-dd}");
+
+            Console.WriteLine($"{"Продано:",-11} {itemCount} шт.");
+            Console.WriteLine($"{"Отримано:",-11} {price} грн.");
+            Console.WriteLine($"{"Зароблено:",-11} {price - costPrice} грн.");
+
+            Console.ReadKey();
+        }
+
+        public static void WaiterStatistic (Period? period, Waiter? waiter)
+        {
+            if (waiter == null)
+            {
+                Console.WriteLine("❌ Офіціанта не обрано!");
+                Thread.Sleep(1000);
+                return;
+            }
+
+            if (period == null)
+            {
+                Console.WriteLine("❌ Дія не може бути виконана через некоректний період!");
+                Thread.Sleep(1000);
+                return;
+            }
+
+            Console.WriteLine("Введіть кінцеву дату:");
+            Console.WriteLine("Можливі формати: РРРР-ММ-ДД | ДД-ММ-РРРР | РРРР.ММ.ДД | ДД.ММ.РРРР");
+            Console.Write("\n👉 Ваша дата: ");
+
+            DateTime endDate;
+            while (!DateTime.TryParse(Console.ReadLine()?.Trim(), out endDate))
+            {
+                Console.WriteLine("❌ Невірний формат дати! Спробуйте ще раз (наприклад: 2025-11-02 або 02.11.2025): ");
+            }
+
+            DateTime startDate;
+
+            switch (period)
+            {
+                case Period.Day:
+                    startDate = endDate;
+                    break;
+                case Period.Week:
+                    startDate = endDate.AddDays(-7);
+                    break;
+                case Period.Month:
+                    startDate = endDate.AddMonths(-1);
+                    break;
+                case Period.Quarter:
+                    startDate = endDate.AddMonths(-3);
+                    break;
+                case Period.Year:
+                    startDate = endDate.AddYears(-1);
+                    break;
+                default:
+                    startDate = endDate;
+                    break;
+            }
+
+            var stat = (receiptCount: 0, actualPayment: 0m, price: 0m, costPrice: 0m);
+
+            foreach (var receipt in ReceiptList.AllReceipts)
+            {
+                if (receipt.Waiter.Id != waiter.Id)
+                    continue;
+
+                if (receipt.ClosedAt.Date < startDate.Date || receipt.ClosedAt.Date > endDate.Date)
+                    continue;
+
+                stat.receiptCount++;
+                stat.actualPayment += receipt.ActualPayment;
+                stat.price += receipt.Orders.Sum(o => o.TotalPrice);
+                stat.costPrice += receipt.Orders.Sum(o => o.Item.CostPrice * o.Quantity);
+            }
+
+            Console.Clear();
+            Console.WriteLine($"🤵 СТАТИСТИКА ПО ОФІЦІАНТУ '{waiter.Name}'");
+
+            Console.WriteLine(period == Period.Day
+                ? $"\n📆 За дату: {endDate:yyyy-MM-dd}"
+                : $"\n📆 З {startDate:yyyy-MM-dd} по {endDate:yyyy-MM-dd}");
+
+            Console.WriteLine($"\n{"Чеки:", -14} {stat.receiptCount}");
+            Console.WriteLine($"{"Отримано:", -14} {stat.actualPayment} грн");
+            Console.WriteLine($"{"Продажі:", -14} {stat.price} грн");
+            Console.WriteLine($"{"Собівартість:", -14} {stat.costPrice} грн");
+            Console.WriteLine($"{"Прибуток:", -14} {stat.price - stat.costPrice} грн");
+
+            Console.ReadKey();
+        }
 
     }
 }
