@@ -12,3 +12,17 @@ E:\fl\Project_Managemant_Systeam\obj\Debug\net8.0\refint\Project_Managemant_Syst
 E:\fl\Project_Managemant_Systeam\obj\Debug\net8.0\Project_Managemant_Systeam.pdb
 E:\fl\Project_Managemant_Systeam\obj\Debug\net8.0\Project_Managemant_Systeam.genruntimeconfig.cache
 E:\fl\Project_Managemant_Systeam\obj\Debug\net8.0\ref\Project_Managemant_Systeam.dll
+C:\Users\Danil\OneDrive\Рабочий стол\Project_Managemant_Systeam\bin\Debug\net8.0\Project_Managemant_Systeam.exe
+C:\Users\Danil\OneDrive\Рабочий стол\Project_Managemant_Systeam\bin\Debug\net8.0\Project_Managemant_Systeam.deps.json
+C:\Users\Danil\OneDrive\Рабочий стол\Project_Managemant_Systeam\bin\Debug\net8.0\Project_Managemant_Systeam.runtimeconfig.json
+C:\Users\Danil\OneDrive\Рабочий стол\Project_Managemant_Systeam\bin\Debug\net8.0\Project_Managemant_Systeam.dll
+C:\Users\Danil\OneDrive\Рабочий стол\Project_Managemant_Systeam\bin\Debug\net8.0\Project_Managemant_Systeam.pdb
+C:\Users\Danil\OneDrive\Рабочий стол\Project_Managemant_Systeam\obj\Debug\net8.0\Project_Managemant_Systeam.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Danil\OneDrive\Рабочий стол\Project_Managemant_Systeam\obj\Debug\net8.0\Project_Managemant_Systeam.AssemblyInfoInputs.cache
+C:\Users\Danil\OneDrive\Рабочий стол\Project_Managemant_Systeam\obj\Debug\net8.0\Project_Managemant_Systeam.AssemblyInfo.cs
+C:\Users\Danil\OneDrive\Рабочий стол\Project_Managemant_Systeam\obj\Debug\net8.0\Project_Managemant_Systeam.csproj.CoreCompileInputs.cache
+C:\Users\Danil\OneDrive\Рабочий стол\Project_Managemant_Systeam\obj\Debug\net8.0\Project_Managemant_Systeam.dll
+C:\Users\Danil\OneDrive\Рабочий стол\Project_Managemant_Systeam\obj\Debug\net8.0\refint\Project_Managemant_Systeam.dll
+C:\Users\Danil\OneDrive\Рабочий стол\Project_Managemant_Systeam\obj\Debug\net8.0\Project_Managemant_Systeam.pdb
+C:\Users\Danil\OneDrive\Рабочий стол\Project_Managemant_Systeam\obj\Debug\net8.0\Project_Managemant_Systeam.genruntimeconfig.cache
+C:\Users\Danil\OneDrive\Рабочий стол\Project_Managemant_Systeam\obj\Debug\net8.0\ref\Project_Managemant_Systeam.dll

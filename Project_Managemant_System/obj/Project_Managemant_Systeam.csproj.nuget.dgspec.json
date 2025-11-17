@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Danil\\OneDrive\\Рабочий стол\\Project_MS_Versions\\V1_Project_Managemant_Systeam\\Project_Managemant_Systeam.csproj": {}
+    "C:\\Users\\Danil\\OneDrive\\Рабочий стол\\Project_Managemant_Systeam\\Project_Managemant_Systeam.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Danil\\OneDrive\\Рабочий стол\\Project_MS_Versions\\V1_Project_Managemant_Systeam\\Project_Managemant_Systeam.csproj": {
+    "C:\\Users\\Danil\\OneDrive\\Рабочий стол\\Project_Managemant_Systeam\\Project_Managemant_Systeam.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Danil\\OneDrive\\Рабочий стол\\Project_MS_Versions\\V1_Project_Managemant_Systeam\\Project_Managemant_Systeam.csproj",
+        "projectUniqueName": "C:\\Users\\Danil\\OneDrive\\Рабочий стол\\Project_Managemant_Systeam\\Project_Managemant_Systeam.csproj",
         "projectName": "Project_Managemant_Systeam",
-        "projectPath": "C:\\Users\\Danil\\OneDrive\\Рабочий стол\\Project_MS_Versions\\V1_Project_Managemant_Systeam\\Project_Managemant_Systeam.csproj",
+        "projectPath": "C:\\Users\\Danil\\OneDrive\\Рабочий стол\\Project_Managemant_Systeam\\Project_Managemant_Systeam.csproj",
         "packagesPath": "C:\\Users\\Danil\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Danil\\OneDrive\\Рабочий стол\\Project_MS_Versions\\V1_Project_Managemant_Systeam\\obj\\",
+        "outputPath": "C:\\Users\\Danil\\OneDrive\\Рабочий стол\\Project_Managemant_Systeam\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "D:\\1.Programs\\Visual Studio\\Shared\\NuGetPackages"
