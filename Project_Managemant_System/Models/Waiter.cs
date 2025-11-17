@@ -8,7 +8,7 @@ using System.Threading.Tasks;
 
 namespace Project_Managemant_System.Models
 {
-    internal class Waiter
+    public class Waiter
     {
         [JsonInclude]
         public Guid Id { get; private set; }

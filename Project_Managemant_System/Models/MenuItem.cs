@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Project_Managemant_System.Models
 {
-    internal class MenuItem
+    public class MenuItem
     {
         public Guid Id { get; set; }
         public string Name { get; set; }

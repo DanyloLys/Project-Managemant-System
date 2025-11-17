@@ -13,7 +13,7 @@ namespace Project_Managemant_System.Models
         Cook
     }
 
-    internal class User
+    public class User
     {
         public Guid Id { get; private set; } = Guid.NewGuid();
         public string Name { get; set; }

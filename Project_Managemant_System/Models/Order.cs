@@ -3,19 +3,12 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using Project_Managemant_System.Models.enums;
 using Project_Managemant_System.Services;
 
 namespace Project_Managemant_System.Models
 {
-    public enum Status
-    {
-        Ordered,   // Замовлено
-        Preparing, // Готується
-        Submitted, // Подано
-        Cancelled  // Скасовано
-    }
-
-    internal class Order
+    public class Order
     {
         public MenuItem Item { get; set; }
         public int Quantity { get; set; }

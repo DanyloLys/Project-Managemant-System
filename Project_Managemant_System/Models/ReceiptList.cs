@@ -7,7 +7,7 @@ using Project_Managemant_System.Services;
 
 namespace Project_Managemant_System.Models
 {
-    internal class ReceiptList
+    public class ReceiptList
     {
         public static List<Receipt> AllReceipts { get; set; } = new List<Receipt>();
     }
