@@ -59,7 +59,7 @@ namespace Project_Managemant_System
                 Console.WriteLine("║  5. Створити чек                                 ║");
                 Console.WriteLine("║  6. Управління меню                              ║");
                 Console.WriteLine("║  7. Статистика                                   ║");
-                Console.WriteLine("║  8. Вихід                                        ║");
+                Console.WriteLine("║  0. Вихід                                        ║");
                 Console.WriteLine("╚══════════════════════════════════════════════════╝");
                 Console.ResetColor();
                 Console.Write("\n👉 Оберіть пункт меню: ");
@@ -88,9 +88,12 @@ namespace Project_Managemant_System
                         MenuManager.ManageMenu(menu);
                         break;
                     case "7":
-                        ReceiptService.ShowReceiptStatistic(DateTime.Now);
+                        StatiscticService.ShowStatistic(StatiscticService.ChousePeriod());
                         break;
                     case "8":
+                        StatiscticService.ShowTableStatistic(StatiscticService.ChousePeriod());
+                        break;
+                    case "0":
                         DataRepository.SaveToJson(menu, "data/menu.json");
                         DataRepository.SaveToJson(currentReceipt, "data/currentReceipt.json");
                         DataRepository.SaveToJson(ReceiptList.AllReceipts, "data/receiptList.json");
