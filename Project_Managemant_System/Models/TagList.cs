@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Project_Managemant_System.Models
 {
-    internal class TagList
+    public class TagList
     {
         public static List<Tag> Tags { get; set; } = new List<Tag>();
     }

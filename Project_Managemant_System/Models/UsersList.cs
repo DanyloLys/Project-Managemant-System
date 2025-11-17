@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Project_Managemant_System.Models
 {
-    internal class UsersList
+    public class UsersList
     {
         public static List<Waiter> AllWaiters { get; set; } = new List<Waiter>();
     }

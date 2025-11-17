@@ -1,23 +1,28 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.Runtime.CompilerServices;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using Project_Managemant_System.Interfaces;
 using Project_Managemant_System.Models;
+using Project_Managemant_System.Models.enums;
 
 namespace Project_Managemant_System.Services
 {
-    internal class ReceiptService
+    class ReceiptWaiterService : IReceiptWaiter
     {
-        public static void AddOrder(Order order, Receipt receipt)
+        private readonly IReceiptViewer _viewer;
+        private readonly IReceiptCalculator _calc;
+        private readonly IOrderManagementUI _orderUI;
+
+        public ReceiptWaiterService(IReceiptViewer viewer, IReceiptCalculator calc, IOrderManagementUI orderUI)
         {
-            if (receipt.Closed)
-            {
-                Console.WriteLine("⚠️ Чек вже закрито!");
-                return;
-            }
-            receipt.Orders.Add(order);
+            _viewer = viewer;
+            _calc = calc;
+            _orderUI = orderUI;
         }
 
-        public static bool CreateReceipt(Receipt receipt, Waiter waiter)
+        public bool CreateReceipt(Receipt receipt, Waiter waiter)
         {
             if (receipt.Orders.Count == 0)
             {
@@ -52,8 +57,36 @@ namespace Project_Managemant_System.Services
                 return false;
             }
         }
+        public void AddOrder(Order order, Receipt receipt)
+        {
+            if (receipt.Closed)
+            {
+                Console.WriteLine("⚠️ Чек вже закрито!");
+                return;
+            }
+            receipt.Orders.Add(order);
+        }
+        public void EditReceipt()
+        {
+            _viewer.ShowAllReceipts("📜 УСІ ЗАМОВЛЕННЯ:");
 
-        public static void ShowOrder(Receipt receipt, string title)
+            Console.Write("\nВведіть номер чеку, який бажаєте відредагувти (або 0 для виходу): ");
+            string input = Console.ReadLine();
+            if (int.TryParse(input, out int index) && index > 0 && index <= ReceiptList.AllReceipts.Count)
+            {
+                var receipt = ReceiptList.AllReceipts[index - 1];
+                if (!receipt.Closed)
+                {
+                    ShowOrder(receipt, $"🧾 ЗАМОВЛЕННЯ №:{index}");
+                }
+                else
+                {
+                    Console.WriteLine("⚠️ Цей чек вже закрито, його неможливо редагувати!");
+                }
+                Console.ReadKey();
+            }
+        }
+        public void ShowOrder(Receipt receipt, string title)
         {
             while (true)
             {
@@ -80,73 +113,13 @@ namespace Project_Managemant_System.Services
                 }
                 Console.WriteLine($"\n💰 Загальна сума: {total} грн");
 
-                if (!ChangeOrderStatus(receipt)) break;
+                if (!_orderUI.ChangeOrderStatusUI(receipt))
+                    break;
             }
         }
-
-        private static bool ChangeOrderStatus(Receipt receipt)
+        public void ShowHistory()
         {
-            Console.Write("\nВведіть номер замовлення, щоб змінити його статус або переглянути історію (0 для виходу): ");
-
-            if (int.TryParse(Console.ReadLine(), out int index) && index >= 0 && index <= receipt.Orders.Count)
-            {
-                if (index == 0) return false;
-
-                Console.Write("\nВведіть номер статусу:\n 1. Готується\n 2. Подано\n 3. Скасовано");
-                Console.Write("\nАбо оберіть дію:\n 4. Вивести історію змін статусу\n 0. Відмінити\nВаш вибір: ");
-
-                if (int.TryParse(Console.ReadLine(), out int statusIndex))
-                {
-                    switch (statusIndex)
-                    {
-                        case 1: OrderService.UpdateStatus(receipt.Orders[index - 1], Status.Preparing); break;
-                        case 2: OrderService.UpdateStatus(receipt.Orders[index - 1], Status.Submitted); break;
-                        case 3: OrderService.UpdateStatus(receipt.Orders[index - 1], Status.Cancelled); break;
-                        case 4: Console.WriteLine(); OrderService.PrintStatusHistory(receipt.Orders[index - 1]); Console.ReadKey(); break;
-                        default: break;
-                    }
-                }
-            }
-            else
-            {
-                Console.WriteLine("⚠️ Помилка введення!");
-                Console.ReadKey();
-            }
-
-            return true;
-        }
-
-        public static void ShowAllReceipts(string title)
-        {
-            Console.Clear();
-            Console.ForegroundColor = ConsoleColor.Blue;
-            Console.WriteLine(title);
-            Console.ResetColor();
-
-            if (ReceiptList.AllReceipts.Count == 0)
-            {
-                Console.WriteLine("📭 Історія порожня!");
-                Console.ReadKey();
-                return;
-            }
-
-            for (int i = 0; i < ReceiptList.AllReceipts.Count; i++)
-            {
-                var r = ReceiptList.AllReceipts[i];
-
-                Console.WriteLine(
-                    $"{i + 1}. {r.CreatedAt:g} — " +
-                    $"{(r.TableNumber == 0 ? "Замовлення з собою" : "Столик №:" + r.TableNumber)} — " +
-                    $"{(r.Closed ? $"✅ Закрито об {r.ClosedAt}" : "🕓 Відкрито")} — " +
-                    $"Замовлення: {TotalSum(r)} грн. " +
-                    $"{(r.Closed ? $"Чайові: {r.ActualPayment - TotalSum(r)} грн." : "")}"
-                );
-            }
-        }
-
-        public static void ShowHistory()
-        {
-            ShowAllReceipts("📜 ІСТОРІЯ ЗАМОВЛЕНЬ:");
+            _viewer.ShowAllReceipts("📜 ІСТОРІЯ ЗАМОВЛЕНЬ:");
 
             Console.Write("\nВведіть номер чеку, щоб закрити його (або 0 для виходу): ");
             string input = Console.ReadLine();
@@ -171,12 +144,12 @@ namespace Project_Managemant_System.Services
                         var confirm = Console.ReadKey().KeyChar;
                         if (confirm == '+' || confirm == '=')
                         {
-                            Console.WriteLine($"\nСума до сплати: {TotalSum(receipt)} грн.");
+                            Console.WriteLine($"\nСума до сплати: {_calc.TotalSum(receipt)} грн.");
                             Console.Write("Введіть фактичну оплату: ");
 
                             if (Decimal.TryParse(Console.ReadLine(), out decimal actualPayment))
                             {
-                                if (actualPayment >= TotalSum(receipt))
+                                if (actualPayment >= _calc.TotalSum(receipt))
                                 {
                                     receipt.ActualPayment = actualPayment;
                                     receipt.Closed = true;
@@ -201,36 +174,5 @@ namespace Project_Managemant_System.Services
                 Console.ReadKey();
             }
         }
-
-        public static void EditReceipt()
-        {
-            ShowAllReceipts("📜 УСІ ЗАМОВЛЕННЯ:");
-
-            Console.Write("\nВведіть номер чеку, який бажаєте відредагувти (або 0 для виходу): ");
-            string input = Console.ReadLine();
-            if (int.TryParse(input, out int index) && index > 0 && index <= ReceiptList.AllReceipts.Count)
-            {
-                var receipt = ReceiptList.AllReceipts[index - 1];
-                if (!receipt.Closed)
-                {
-                    ShowOrder(receipt, $"🧾 ЗАМОВЛЕННЯ №:{index}");
-                }
-                else
-                {
-                    Console.WriteLine("⚠️ Цей чек вже закрито, його неможливо редагувати!");
-                }
-                Console.ReadKey();
-            }
-        }
-
-        public static decimal TotalSum(Receipt receipt)
-        {
-            decimal sum = 0;
-            foreach (var o in receipt.Orders)
-                if (o.OrderStatus == Status.Submitted)
-                    sum += o.TotalPrice;
-            return sum;
-        }
-
     }
 }

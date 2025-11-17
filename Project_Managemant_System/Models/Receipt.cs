@@ -7,7 +7,7 @@ using Project_Managemant_System.Services;
 
 namespace Project_Managemant_System.Models
 {
-    internal class Receipt
+    public class Receipt
     {
         public Guid Id { get; set; }
         public DateTime CreatedAt { get; set; } = DateTime.Now;

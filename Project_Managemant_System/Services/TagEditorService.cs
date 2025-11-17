@@ -3,56 +3,21 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using Project_Managemant_System.Interfaces;
 using Project_Managemant_System.Models;
 
 namespace Project_Managemant_System.Services
 {
-    internal class TagService
+    class TagEditorService : ITagEditor
     {
-        public static void ManageTag(Menu menu)
+        private readonly ITagViewer _viewer;
+
+        public TagEditorService(ITagViewer viewer)
         {
-            while (true)
-            {
-                Console.Clear();
-                Console.ForegroundColor = ConsoleColor.Cyan;
-                Console.WriteLine("🏷️ УПРАВЛІННЯ ТЕГАМИ:");
-                Console.ResetColor();
-                Console.WriteLine("1. Створити тег" +
-                    "\n2. Редагувати тег" +
-                    "\n3. Видалити тег" +
-                    "\n4. Переглянути теги" +
-                    "\n0. Назад");
-
-                Console.Write("\n👉 Ваш вибір: ");
-                var input = Console.ReadKey().KeyChar;
-
-                switch (input)
-                {
-                    case '1':
-                        AddTag();
-                        continue;
-                    case '2':
-                        EditTag(menu);
-                        continue;
-                    case '3':
-                        DeleteTag(menu);
-                        continue;
-                    case '4':
-                        ShowAllTags("📋 СПИСОК УСІХ ТЕГІВ:");
-                        Console.WriteLine("\nНатисніть будь-яку клавішу, щоб повернутись...");
-                        Console.ReadKey();
-                        continue;
-                    case '0':
-                        return;
-                    default:
-                        Console.WriteLine("❌ Невірний вибір!");
-                        Thread.Sleep(1000);
-                        break;
-                }
-            }
+            _viewer = viewer;
         }
 
-        private static void AddTag()
+        public void AddTag()
         {
             Console.Clear();
             Console.ForegroundColor = ConsoleColor.Cyan;
@@ -85,10 +50,9 @@ namespace Project_Managemant_System.Services
 
             Thread.Sleep(1000);
         }
-        
-        private static void EditTag(Menu menu)
+        public void EditTag(Menu menu)
         {
-            if (!ShowAllTags("✏️ РЕДАГУВАННЯ ТЕГІВ:")) return;
+            if (!_viewer.ShowAllTags("✏️ РЕДАГУВАННЯ ТЕГІВ:")) return;
 
             Console.Write("\nВведіть номер тега для редагування (або 0 для виходу): ");
             if (!int.TryParse(Console.ReadLine(), out int input))
@@ -157,10 +121,9 @@ namespace Project_Managemant_System.Services
 
             Thread.Sleep(1000);
         }
-
-        private static void DeleteTag(Menu menu)
+        public void DeleteTag(Menu menu)
         {
-            if (!ShowAllTags("🗑️ ВИДАЛЕННЯ ТЕГІВ:")) return;
+            if (!_viewer.ShowAllTags("🗑️ ВИДАЛЕННЯ ТЕГІВ:")) return;
 
             Console.Write("\nВведіть номер тега для видалення (або 0 для виходу): ");
             if (!int.TryParse(Console.ReadLine(), out int input))
@@ -209,29 +172,6 @@ namespace Project_Managemant_System.Services
             }
 
             Thread.Sleep(1000);
-        }
-
-        public static bool ShowAllTags(string title)
-        {
-            Console.Clear();
-            Console.ForegroundColor = ConsoleColor.Cyan;
-            Console.WriteLine($"\n{title}");
-            Console.ResetColor();
-
-            if (TagList.Tags.Count == 0)
-            {
-                Console.WriteLine("⚠️ Список тегів порожній!");
-                Thread.Sleep(1000);
-                return false;
-            }
-
-            int i = 0;
-            foreach (var tag in TagList.Tags)
-            {
-                Console.WriteLine($"{++i}. {tag}");
-            }
-
-            return true;
         }
     }
 }

@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Project_Managemant_System.Models
 {
-    internal class Tag
+    public class Tag
     {
         public Guid Id { get; set; } = Guid.NewGuid();
         public string Name { get; set; } = string.Empty;
