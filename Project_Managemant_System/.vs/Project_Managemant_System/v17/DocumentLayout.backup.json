@@ -3,196 +3,168 @@
   "WorkspaceRootPath": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|solutionrelative:presentation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\services\\ordermanagementuiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:services\\ordermanagementuiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\presentation\\services\\statisticadminuiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|solutionrelative:presentation\\services\\statisticadminuiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\services\\waiteradminuiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:services\\waiteradminuiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\presentation\\services\\waiteradminuiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|solutionrelative:presentation\\services\\waiteradminuiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\services\\statisticbaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:services\\statisticbaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\presentation\\services\\tagmanagementuiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|solutionrelative:presentation\\services\\tagmanagementuiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\services\\waiteradminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:services\\waiteradminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\presentation\\services\\tageditoruiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|solutionrelative:presentation\\services\\tageditoruiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\services\\tagmanagementuiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:services\\tagmanagementuiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\presentation\\services\\statisticwaiterselfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|solutionrelative:presentation\\services\\statisticwaiterselfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\services\\tageditorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:services\\tageditorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\presentation\\services\\statisticbaseuiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|solutionrelative:presentation\\services\\statisticbaseuiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\services\\receiptwaiterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:services\\receiptwaiterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\presentation\\services\\receiptwaiteruiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|solutionrelative:presentation\\services\\receiptwaiteruiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\services\\statisticwaiterselfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:services\\statisticwaiterselfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\presentation\\services\\receiptviewerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|solutionrelative:presentation\\services\\receiptviewerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\services\\receiptcalculatorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:services\\receiptcalculatorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\presentation\\services\\ordermanagementuiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|solutionrelative:presentation\\services\\ordermanagementuiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\services\\menueditorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:services\\menueditorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\presentation\\services\\menuviewerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|solutionrelative:presentation\\services\\menuviewerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\services\\menumanagementuiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:services\\menumanagementuiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\presentation\\services\\menumanagementuiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|solutionrelative:presentation\\services\\menumanagementuiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\interfaces\\imenueditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:interfaces\\imenueditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\presentation\\services\\menueditoruiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|solutionrelative:presentation\\services\\menueditoruiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\interfaces\\imenumanagementui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:interfaces\\imenumanagementui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\businesslogic\\services\\waiteradminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\services\\waiteradminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\interfaces\\imenuviewer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:interfaces\\imenuviewer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\businesslogic\\services\\tageditorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\services\\tageditorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\interfaces\\iordercontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:interfaces\\iordercontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\businesslogic\\services\\statisticbaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\services\\statisticbaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\services\\tagviewerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:services\\tagviewerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\businesslogic\\services\\statisticadminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\services\\statisticadminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\services\\statisticadminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:services\\statisticadminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\businesslogic\\services\\receiptwaiterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\services\\receiptwaiterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\services\\receiptviewerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:services\\receiptviewerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\businesslogic\\services\\receiptcalculatorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\services\\receiptcalculatorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\services\\ordercontrolservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:services\\ordercontrolservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\businesslogic\\services\\ordercontrolservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\services\\ordercontrolservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\services\\menuviewerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:services\\menuviewerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\businesslogic\\services\\menueditorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\services\\menueditorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\interfaces\\iwaiterstatisticself.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:interfaces\\iwaiterstatisticself.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\businesslogic\\services\\dataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\services\\dataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\interfaces\\iwaitermanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:interfaces\\iwaitermanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\businesslogic\\interfaces\\idataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\interfaces\\idataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\interfaces\\iwaiteradminui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:interfaces\\iwaiteradminui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{54DB4914-7167-429B-AC35-9EC41EA491B4}|Persistence\\Persistence.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\persistence\\data\\datarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54DB4914-7167-429B-AC35-9EC41EA491B4}|Persistence\\Persistence.csproj|solutionrelative:persistence\\data\\datarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\interfaces\\itagviewer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:interfaces\\itagviewer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\presentation\\interfaces\\imenuviewer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|solutionrelative:presentation\\interfaces\\imenuviewer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\interfaces\\itagmanagementui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:interfaces\\itagmanagementui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\presentation\\interfaces\\imenumanagementui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|solutionrelative:presentation\\interfaces\\imenumanagementui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\interfaces\\itageditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:interfaces\\itageditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\presentation\\interfaces\\imenueditorui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|solutionrelative:presentation\\interfaces\\imenueditorui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\interfaces\\istatisticmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:interfaces\\istatisticmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\businesslogic\\interfaces\\iwaitermanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\interfaces\\iwaitermanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\interfaces\\istatisticbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:interfaces\\istatisticbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\businesslogic\\interfaces\\itageditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\interfaces\\itageditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\interfaces\\ireceiptwaiter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:interfaces\\ireceiptwaiter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\businesslogic\\interfaces\\istatisticmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\interfaces\\istatisticmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\interfaces\\ireceiptviewer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:interfaces\\ireceiptviewer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\businesslogic\\interfaces\\istatisticbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\interfaces\\istatisticbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\interfaces\\ireceiptcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:interfaces\\ireceiptcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\businesslogic\\interfaces\\ireceiptwaiter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\interfaces\\ireceiptwaiter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\interfaces\\iorderwaitercontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:interfaces\\iorderwaitercontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\businesslogic\\interfaces\\iorderwaitercontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\interfaces\\iorderwaitercontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\interfaces\\iordermanagementui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:interfaces\\iordermanagementui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\businesslogic\\interfaces\\iordercontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\interfaces\\iordercontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\interfaces\\iorderkitchencontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:interfaces\\iorderkitchencontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\businesslogic\\interfaces\\imenueditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8280A5BF-3F26-4797-8D1F-CAC27DB6A93B}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\interfaces\\imenueditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\presentation\\interfaces\\iwaiterstatisticself.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|solutionrelative:presentation\\interfaces\\iwaiterstatisticself.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\models\\enums\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:models\\enums\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\presentation\\interfaces\\istatisticbaseui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|solutionrelative:presentation\\interfaces\\istatisticbaseui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\models\\tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:models\\tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\presentation\\interfaces\\istatisticmanagementui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|solutionrelative:presentation\\interfaces\\istatisticmanagementui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\presentation\\interfaces\\itageditorui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|solutionrelative:presentation\\interfaces\\itageditorui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\models\\taglist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:models\\taglist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\presentation\\interfaces\\iordermanagementui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|solutionrelative:presentation\\interfaces\\iordermanagementui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\models\\waiter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:models\\waiter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\models\\userslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:models\\userslist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\models\\receipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:models\\receipt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\models\\receiptlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:models\\receiptlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\models\\menuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:models\\menuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\models\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:models\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\models\\enums\\period.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:models\\enums\\period.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\data\\datarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{134711CB-7E19-4255-93C7-8B673E8558CA}|Project_Managemant_System.csproj|solutionrelative:data\\datarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|c:\\users\\danil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\project_managemant_system\\presentation\\interfaces\\ireceiptwaiterui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30AC0878-8F57-4E8D-9F22-D0A6BB3AF538}|Presentation\\Presentation.csproj|solutionrelative:presentation\\interfaces\\ireceiptwaiterui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -202,630 +174,500 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "TagManagementUIService.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\TagManagementUIService.cs",
-              "RelativeDocumentMoniker": "Services\\TagManagementUIService.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\TagManagementUIService.cs",
-              "RelativeToolTip": "Services\\TagManagementUIService.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAcwCQAAAAuAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "StatisticAdminUIService.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Services\\StatisticAdminUIService.cs",
+              "RelativeDocumentMoniker": "Presentation\\Services\\StatisticAdminUIService.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Services\\StatisticAdminUIService.cs",
+              "RelativeToolTip": "Presentation\\Services\\StatisticAdminUIService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T14:10:49.237Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "ReceiptWaiterService.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\ReceiptWaiterService.cs",
-              "RelativeDocumentMoniker": "Services\\ReceiptWaiterService.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\ReceiptWaiterService.cs",
-              "RelativeToolTip": "Services\\ReceiptWaiterService.cs",
-              "ViewState": "AgIAAHYAAAAAAAAAAAAowAsAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T20:03:51.816Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T18:38:14.688Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "TagEditorService.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\TagEditorService.cs",
-              "RelativeDocumentMoniker": "Services\\TagEditorService.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\TagEditorService.cs",
-              "RelativeToolTip": "Services\\TagEditorService.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Title": "StatisticBaseUIService.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Services\\StatisticBaseUIService.cs",
+              "RelativeDocumentMoniker": "Presentation\\Services\\StatisticBaseUIService.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Services\\StatisticBaseUIService.cs",
+              "RelativeToolTip": "Presentation\\Services\\StatisticBaseUIService.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAnwDMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T20:07:40.588Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T21:06:27.858Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "StatisticWaiterSelfService.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Services\\StatisticWaiterSelfService.cs",
+              "RelativeDocumentMoniker": "Presentation\\Services\\StatisticWaiterSelfService.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Services\\StatisticWaiterSelfService.cs",
+              "RelativeToolTip": "Presentation\\Services\\StatisticWaiterSelfService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAMwAwAAABCAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-08T18:26:32.705Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T21:13:31.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TagEditorUIService.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Services\\TagEditorUIService.cs",
+              "RelativeDocumentMoniker": "Presentation\\Services\\TagEditorUIService.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Services\\TagEditorUIService.cs",
+              "RelativeToolTip": "Presentation\\Services\\TagEditorUIService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T20:51:11.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TagManagementUIService.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Services\\TagManagementUIService.cs",
+              "RelativeDocumentMoniker": "Presentation\\Services\\TagManagementUIService.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Services\\TagManagementUIService.cs",
+              "RelativeToolTip": "Presentation\\Services\\TagManagementUIService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBAAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T20:14:41.773Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "WaiterAdminUIService.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\WaiterAdminUIService.cs",
-              "RelativeDocumentMoniker": "Services\\WaiterAdminUIService.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\WaiterAdminUIService.cs",
-              "RelativeToolTip": "Services\\WaiterAdminUIService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwCsAAAAlAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Services\\WaiterAdminUIService.cs",
+              "RelativeDocumentMoniker": "Presentation\\Services\\WaiterAdminUIService.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Services\\WaiterAdminUIService.cs",
+              "RelativeToolTip": "Presentation\\Services\\WaiterAdminUIService.cs",
+              "ViewState": "AgIAAOcAAAAAAAAAAAAnwBIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T13:51:26.289Z",
+              "WhenOpened": "2025-11-19T18:47:52.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Program.cs",
+              "RelativeDocumentMoniker": "Presentation\\Program.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Program.cs",
+              "RelativeToolTip": "Presentation\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T17:45:30.176Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "WaiterAdminService.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\WaiterAdminService.cs",
-              "RelativeDocumentMoniker": "Services\\WaiterAdminService.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\WaiterAdminService.cs",
-              "RelativeToolTip": "Services\\WaiterAdminService.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "DocumentIndex": 7,
+              "Title": "ReceiptWaiterUIService.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Services\\ReceiptWaiterUIService.cs",
+              "RelativeDocumentMoniker": "Presentation\\Services\\ReceiptWaiterUIService.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Services\\ReceiptWaiterUIService.cs",
+              "RelativeToolTip": "Presentation\\Services\\ReceiptWaiterUIService.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAkwA0AAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T20:00:32.649Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "OrderManagementUIService.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\OrderManagementUIService.cs",
-              "RelativeDocumentMoniker": "Services\\OrderManagementUIService.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\OrderManagementUIService.cs",
-              "RelativeToolTip": "Services\\OrderManagementUIService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBMAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T15:29:52.046Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T19:19:33.728Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "StatisticWaiterSelfService.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\StatisticWaiterSelfService.cs",
-              "RelativeDocumentMoniker": "Services\\StatisticWaiterSelfService.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\StatisticWaiterSelfService.cs",
-              "RelativeToolTip": "Services\\StatisticWaiterSelfService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAEAAAAAAAAAA==",
+              "Title": "ReceiptViewerService.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Services\\ReceiptViewerService.cs",
+              "RelativeDocumentMoniker": "Presentation\\Services\\ReceiptViewerService.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Services\\ReceiptViewerService.cs",
+              "RelativeToolTip": "Presentation\\Services\\ReceiptViewerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T19:59:36.171Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "StatisticBaseService.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\StatisticBaseService.cs",
-              "RelativeDocumentMoniker": "Services\\StatisticBaseService.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\StatisticBaseService.cs",
-              "RelativeToolTip": "Services\\StatisticBaseService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T13:18:28.517Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T20:18:24.547Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "ReceiptCalculatorService.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\ReceiptCalculatorService.cs",
-              "RelativeDocumentMoniker": "Services\\ReceiptCalculatorService.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\ReceiptCalculatorService.cs",
-              "RelativeToolTip": "Services\\ReceiptCalculatorService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
+              "Title": "OrderManagementUIService.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Services\\OrderManagementUIService.cs",
+              "RelativeDocumentMoniker": "Presentation\\Services\\OrderManagementUIService.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Services\\OrderManagementUIService.cs",
+              "RelativeToolTip": "Presentation\\Services\\OrderManagementUIService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA+AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T13:11:19.392Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T20:17:48.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MenuViewerService.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Services\\MenuViewerService.cs",
+              "RelativeDocumentMoniker": "Presentation\\Services\\MenuViewerService.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Services\\MenuViewerService.cs",
+              "RelativeToolTip": "Presentation\\Services\\MenuViewerService.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAYwHAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T18:34:09.133Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
               "Title": "MenuManagementUIService.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\MenuManagementUIService.cs",
-              "RelativeDocumentMoniker": "Services\\MenuManagementUIService.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\MenuManagementUIService.cs",
-              "RelativeToolTip": "Services\\MenuManagementUIService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBQAAAAAAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Services\\MenuManagementUIService.cs",
+              "RelativeDocumentMoniker": "Presentation\\Services\\MenuManagementUIService.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Services\\MenuManagementUIService.cs",
+              "RelativeToolTip": "Presentation\\Services\\MenuManagementUIService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAMwBMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T14:25:16.904Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "MenuEditorService.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\MenuEditorService.cs",
-              "RelativeDocumentMoniker": "Services\\MenuEditorService.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\MenuEditorService.cs",
-              "RelativeToolTip": "Services\\MenuEditorService.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAQwBQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T19:48:06.02Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T18:08:01.018Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 12,
-              "Title": "IMenuEditor.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IMenuEditor.cs",
-              "RelativeDocumentMoniker": "Interfaces\\IMenuEditor.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IMenuEditor.cs",
-              "RelativeToolTip": "Interfaces\\IMenuEditor.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAANAAAAAAAAAA==",
+              "Title": "MenuEditorUIService.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Services\\MenuEditorUIService.cs",
+              "RelativeDocumentMoniker": "Presentation\\Services\\MenuEditorUIService.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Services\\MenuEditorUIService.cs",
+              "RelativeToolTip": "Presentation\\Services\\MenuEditorUIService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwAoBAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T19:32:42.369Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T18:02:00.398Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 13,
-              "Title": "IMenuManagementUI.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IMenuManagementUI.cs",
-              "RelativeDocumentMoniker": "Interfaces\\IMenuManagementUI.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IMenuManagementUI.cs",
-              "RelativeToolTip": "Interfaces\\IMenuManagementUI.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAANAAAAAAAAAA==",
+              "Title": "WaiterAdminService.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Services\\WaiterAdminService.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\Services\\WaiterAdminService.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Services\\WaiterAdminService.cs",
+              "RelativeToolTip": "BusinessLogic\\Services\\WaiterAdminService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T14:24:58.545Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T18:49:45.028Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 14,
-              "Title": "IMenuViewer.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IMenuViewer.cs",
-              "RelativeDocumentMoniker": "Interfaces\\IMenuViewer.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IMenuViewer.cs",
-              "RelativeToolTip": "Interfaces\\IMenuViewer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBAAAAAAAAAAAAAAAA==",
+              "Title": "TagEditorService.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Services\\TagEditorService.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\Services\\TagEditorService.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Services\\TagEditorService.cs",
+              "RelativeToolTip": "BusinessLogic\\Services\\TagEditorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T19:34:39.321Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T20:20:17.578Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 15,
-              "Title": "IOrderControl.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IOrderControl.cs",
-              "RelativeDocumentMoniker": "Interfaces\\IOrderControl.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IOrderControl.cs",
-              "RelativeToolTip": "Interfaces\\IOrderControl.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAEAAAAAAAAAA==",
+              "Title": "StatisticBaseService.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Services\\StatisticBaseService.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\Services\\StatisticBaseService.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Services\\StatisticBaseService.cs",
+              "RelativeToolTip": "BusinessLogic\\Services\\StatisticBaseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T20:50:50.705Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T21:01:18.429Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 16,
-              "Title": "TagViewerService.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\TagViewerService.cs",
-              "RelativeDocumentMoniker": "Services\\TagViewerService.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\TagViewerService.cs",
-              "RelativeToolTip": "Services\\TagViewerService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAEAAAAAAAAAA==",
+              "Title": "StatisticAdminService.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Services\\StatisticAdminService.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\Services\\StatisticAdminService.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Services\\StatisticAdminService.cs",
+              "RelativeToolTip": "BusinessLogic\\Services\\StatisticAdminService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T20:08:44.654Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T18:50:10.205Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 17,
-              "Title": "StatisticAdminService.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\StatisticAdminService.cs",
-              "RelativeDocumentMoniker": "Services\\StatisticAdminService.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\StatisticAdminService.cs",
-              "RelativeToolTip": "Services\\StatisticAdminService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
+              "Title": "ReceiptWaiterService.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Services\\ReceiptWaiterService.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\Services\\ReceiptWaiterService.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Services\\ReceiptWaiterService.cs",
+              "RelativeToolTip": "BusinessLogic\\Services\\ReceiptWaiterService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T20:05:46.322Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T19:08:06.832Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 18,
-              "Title": "ReceiptViewerService.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\ReceiptViewerService.cs",
-              "RelativeDocumentMoniker": "Services\\ReceiptViewerService.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\ReceiptViewerService.cs",
-              "RelativeToolTip": "Services\\ReceiptViewerService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "Title": "ReceiptCalculatorService.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Services\\ReceiptCalculatorService.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\Services\\ReceiptCalculatorService.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Services\\ReceiptCalculatorService.cs",
+              "RelativeToolTip": "BusinessLogic\\Services\\ReceiptCalculatorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA+AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T20:05:13.011Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T19:16:28.724Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 19,
               "Title": "OrderControlService.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\OrderControlService.cs",
-              "RelativeDocumentMoniker": "Services\\OrderControlService.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\OrderControlService.cs",
-              "RelativeToolTip": "Services\\OrderControlService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAEAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Services\\OrderControlService.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\Services\\OrderControlService.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Services\\OrderControlService.cs",
+              "RelativeToolTip": "BusinessLogic\\Services\\OrderControlService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T19:52:27.426Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T19:35:09.715Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 20,
-              "Title": "MenuViewerService.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\MenuViewerService.cs",
-              "RelativeDocumentMoniker": "Services\\MenuViewerService.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Services\\MenuViewerService.cs",
-              "RelativeToolTip": "Services\\MenuViewerService.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAvwAoAAAAEAAAAAAAAAA==",
+              "Title": "MenuEditorService.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Services\\MenuEditorService.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\Services\\MenuEditorService.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Services\\MenuEditorService.cs",
+              "RelativeToolTip": "BusinessLogic\\Services\\MenuEditorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T19:50:11.913Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T18:03:41.352Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 21,
-              "Title": "IWaiterStatisticSelf.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IWaiterStatisticSelf.cs",
-              "RelativeDocumentMoniker": "Interfaces\\IWaiterStatisticSelf.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IWaiterStatisticSelf.cs",
-              "RelativeToolTip": "Interfaces\\IWaiterStatisticSelf.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "Title": "DataService.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Services\\DataService.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\Services\\DataService.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Services\\DataService.cs",
+              "RelativeToolTip": "BusinessLogic\\Services\\DataService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T19:33:51.96Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T22:07:52.025Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 22,
-              "Title": "IWaiterManagement.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IWaiterManagement.cs",
-              "RelativeDocumentMoniker": "Interfaces\\IWaiterManagement.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IWaiterManagement.cs",
-              "RelativeToolTip": "Interfaces\\IWaiterManagement.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAEAAAAAAAAAA==",
+              "Title": "IDataService.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Interfaces\\IDataService.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\Interfaces\\IDataService.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Interfaces\\IDataService.cs",
+              "RelativeToolTip": "BusinessLogic\\Interfaces\\IDataService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T19:34:21.75Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T22:07:24.271Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 23,
-              "Title": "IWaiterAdminUI.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IWaiterAdminUI.cs",
-              "RelativeDocumentMoniker": "Interfaces\\IWaiterAdminUI.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IWaiterAdminUI.cs",
-              "RelativeToolTip": "Interfaces\\IWaiterAdminUI.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAEAAAAAAAAAA==",
+              "Title": "DataRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Persistence\\Data\\DataRepository.cs",
+              "RelativeDocumentMoniker": "Persistence\\Data\\DataRepository.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Persistence\\Data\\DataRepository.cs",
+              "RelativeToolTip": "Persistence\\Data\\DataRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T13:49:10.719Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T22:09:30.073Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 24,
-              "Title": "ITagViewer.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\ITagViewer.cs",
-              "RelativeDocumentMoniker": "Interfaces\\ITagViewer.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\ITagViewer.cs",
-              "RelativeToolTip": "Interfaces\\ITagViewer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAEAAAAAAAAAA==",
+              "Title": "IMenuViewer.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Interfaces\\IMenuViewer.cs",
+              "RelativeDocumentMoniker": "Presentation\\Interfaces\\IMenuViewer.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Interfaces\\IMenuViewer.cs",
+              "RelativeToolTip": "Presentation\\Interfaces\\IMenuViewer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T19:34:47.419Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T19:26:41.229Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 25,
-              "Title": "ITagManagementUI.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\ITagManagementUI.cs",
-              "RelativeDocumentMoniker": "Interfaces\\ITagManagementUI.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\ITagManagementUI.cs",
-              "RelativeToolTip": "Interfaces\\ITagManagementUI.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Title": "IMenuManagementUI.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Interfaces\\IMenuManagementUI.cs",
+              "RelativeDocumentMoniker": "Presentation\\Interfaces\\IMenuManagementUI.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Interfaces\\IMenuManagementUI.cs",
+              "RelativeToolTip": "Presentation\\Interfaces\\IMenuManagementUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T14:10:30.802Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T18:16:18.219Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 26,
-              "Title": "ITagEditor.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\ITagEditor.cs",
-              "RelativeDocumentMoniker": "Interfaces\\ITagEditor.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\ITagEditor.cs",
-              "RelativeToolTip": "Interfaces\\ITagEditor.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAEAAAAAAAAAA==",
+              "Title": "IMenuEditorUI.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Interfaces\\IMenuEditorUI.cs",
+              "RelativeDocumentMoniker": "Presentation\\Interfaces\\IMenuEditorUI.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Interfaces\\IMenuEditorUI.cs",
+              "RelativeToolTip": "Presentation\\Interfaces\\IMenuEditorUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T19:33:17.422Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T18:03:31.049Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 27,
-              "Title": "IStatisticManagement.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IStatisticManagement.cs",
-              "RelativeDocumentMoniker": "Interfaces\\IStatisticManagement.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IStatisticManagement.cs",
-              "RelativeToolTip": "Interfaces\\IStatisticManagement.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "Title": "IWaiterManagement.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Interfaces\\IWaiterManagement.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\Interfaces\\IWaiterManagement.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Interfaces\\IWaiterManagement.cs",
+              "RelativeToolTip": "BusinessLogic\\Interfaces\\IWaiterManagement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T19:34:28.605Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T18:47:11.569Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 28,
-              "Title": "IStatisticBase.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IStatisticBase.cs",
-              "RelativeDocumentMoniker": "Interfaces\\IStatisticBase.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IStatisticBase.cs",
-              "RelativeToolTip": "Interfaces\\IStatisticBase.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAEAAAAAAAAAA==",
+              "Title": "ITagEditor.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Interfaces\\ITagEditor.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\Interfaces\\ITagEditor.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Interfaces\\ITagEditor.cs",
+              "RelativeToolTip": "BusinessLogic\\Interfaces\\ITagEditor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAABSAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T13:17:27.927Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T20:50:14.224Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 29,
-              "Title": "IReceiptWaiter.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IReceiptWaiter.cs",
-              "RelativeDocumentMoniker": "Interfaces\\IReceiptWaiter.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IReceiptWaiter.cs",
-              "RelativeToolTip": "Interfaces\\IReceiptWaiter.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAEAAAAAAAAAA==",
+              "Title": "IStatisticManagement.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Interfaces\\IStatisticManagement.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\Interfaces\\IStatisticManagement.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Interfaces\\IStatisticManagement.cs",
+              "RelativeToolTip": "BusinessLogic\\Interfaces\\IStatisticManagement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBIAAAA5AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T19:33:34.988Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T18:43:24.372Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 30,
-              "Title": "IReceiptViewer.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IReceiptViewer.cs",
-              "RelativeDocumentMoniker": "Interfaces\\IReceiptViewer.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IReceiptViewer.cs",
-              "RelativeToolTip": "Interfaces\\IReceiptViewer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Title": "IStatisticBase.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Interfaces\\IStatisticBase.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\Interfaces\\IStatisticBase.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Interfaces\\IStatisticBase.cs",
+              "RelativeToolTip": "BusinessLogic\\Interfaces\\IStatisticBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAABWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T19:34:53.803Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T19:32:41.039Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 31,
-              "Title": "IReceiptCalculator.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IReceiptCalculator.cs",
-              "RelativeDocumentMoniker": "Interfaces\\IReceiptCalculator.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IReceiptCalculator.cs",
-              "RelativeToolTip": "Interfaces\\IReceiptCalculator.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Title": "IReceiptWaiter.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Interfaces\\IReceiptWaiter.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\Interfaces\\IReceiptWaiter.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Interfaces\\IReceiptWaiter.cs",
+              "RelativeToolTip": "BusinessLogic\\Interfaces\\IReceiptWaiter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T13:10:12.85Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T19:17:29.607Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 32,
               "Title": "IOrderWaiterControl.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IOrderWaiterControl.cs",
-              "RelativeDocumentMoniker": "Interfaces\\IOrderWaiterControl.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IOrderWaiterControl.cs",
-              "RelativeToolTip": "Interfaces\\IOrderWaiterControl.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Interfaces\\IOrderWaiterControl.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\Interfaces\\IOrderWaiterControl.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Interfaces\\IOrderWaiterControl.cs",
+              "RelativeToolTip": "BusinessLogic\\Interfaces\\IOrderWaiterControl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T19:33:42.489Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T19:32:40.184Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 33,
-              "Title": "IOrderManagementUI.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IOrderManagementUI.cs",
-              "RelativeDocumentMoniker": "Interfaces\\IOrderManagementUI.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IOrderManagementUI.cs",
-              "RelativeToolTip": "Interfaces\\IOrderManagementUI.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAEAAAAAAAAAA==",
+              "Title": "IOrderControl.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Interfaces\\IOrderControl.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\Interfaces\\IOrderControl.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Interfaces\\IOrderControl.cs",
+              "RelativeToolTip": "BusinessLogic\\Interfaces\\IOrderControl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T15:29:36.044Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T20:18:09.803Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 34,
-              "Title": "IOrderKitchenControl.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IOrderKitchenControl.cs",
-              "RelativeDocumentMoniker": "Interfaces\\IOrderKitchenControl.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Interfaces\\IOrderKitchenControl.cs",
-              "RelativeToolTip": "Interfaces\\IOrderKitchenControl.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAEAAAAAAAAAA==",
+              "Title": "IMenuEditor.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Interfaces\\IMenuEditor.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\Interfaces\\IMenuEditor.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\BusinessLogic\\Interfaces\\IMenuEditor.cs",
+              "RelativeToolTip": "BusinessLogic\\Interfaces\\IMenuEditor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T19:32:54.504Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T18:07:07.987Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 35,
-              "Title": "Order.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Models\\Order.cs",
-              "RelativeDocumentMoniker": "Models\\Order.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Models\\Order.cs",
-              "RelativeToolTip": "Models\\Order.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAAAAAAAAAAAA==",
+              "Title": "IWaiterStatisticSelf.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Interfaces\\IWaiterStatisticSelf.cs",
+              "RelativeDocumentMoniker": "Presentation\\Interfaces\\IWaiterStatisticSelf.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Interfaces\\IWaiterStatisticSelf.cs",
+              "RelativeToolTip": "Presentation\\Interfaces\\IWaiterStatisticSelf.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-22T17:25:35.664Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T21:13:11.743Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 36,
-              "Title": "Status.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Models\\enums\\Status.cs",
-              "RelativeDocumentMoniker": "Models\\enums\\Status.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Models\\enums\\Status.cs",
-              "RelativeToolTip": "Models\\enums\\Status.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Title": "IStatisticBaseUI.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Interfaces\\IStatisticBaseUI.cs",
+              "RelativeDocumentMoniker": "Presentation\\Interfaces\\IStatisticBaseUI.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Interfaces\\IStatisticBaseUI.cs",
+              "RelativeToolTip": "Presentation\\Interfaces\\IStatisticBaseUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T14:13:29.779Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T21:10:48.351Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 37,
-              "Title": "Tag.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Models\\Tag.cs",
-              "RelativeDocumentMoniker": "Models\\Tag.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Models\\Tag.cs",
-              "RelativeToolTip": "Models\\Tag.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Title": "IStatisticManagementUI.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Interfaces\\IStatisticManagementUI.cs",
+              "RelativeDocumentMoniker": "Presentation\\Interfaces\\IStatisticManagementUI.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Interfaces\\IStatisticManagementUI.cs",
+              "RelativeToolTip": "Presentation\\Interfaces\\IStatisticManagementUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAA+AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-13T17:42:18.394Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T18:40:06.099Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 38,
-              "Title": "User.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Models\\User.cs",
-              "RelativeDocumentMoniker": "Models\\User.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Models\\User.cs",
-              "RelativeToolTip": "Models\\User.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAKAAAAAAAAAA==",
+              "Title": "ITagEditorUI.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Interfaces\\ITagEditorUI.cs",
+              "RelativeDocumentMoniker": "Presentation\\Interfaces\\ITagEditorUI.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Interfaces\\ITagEditorUI.cs",
+              "RelativeToolTip": "Presentation\\Interfaces\\ITagEditorUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-16T16:22:00.58Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T20:50:53.565Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 39,
-              "Title": "TagList.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Models\\TagList.cs",
-              "RelativeDocumentMoniker": "Models\\TagList.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Models\\TagList.cs",
-              "RelativeToolTip": "Models\\TagList.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Title": "IOrderManagementUI.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Interfaces\\IOrderManagementUI.cs",
+              "RelativeDocumentMoniker": "Presentation\\Interfaces\\IOrderManagementUI.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Interfaces\\IOrderManagementUI.cs",
+              "RelativeToolTip": "Presentation\\Interfaces\\IOrderManagementUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-09T16:03:12.837Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-19T20:18:52.06Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 40,
-              "Title": "Waiter.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Models\\Waiter.cs",
-              "RelativeDocumentMoniker": "Models\\Waiter.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Models\\Waiter.cs",
-              "RelativeToolTip": "Models\\Waiter.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Title": "IReceiptWaiterUI.cs",
+              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Interfaces\\IReceiptWaiterUI.cs",
+              "RelativeDocumentMoniker": "Presentation\\Interfaces\\IReceiptWaiterUI.cs",
+              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Presentation\\Interfaces\\IReceiptWaiterUI.cs",
+              "RelativeToolTip": "Presentation\\Interfaces\\IReceiptWaiterUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-05T18:01:17.318Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 41,
-              "Title": "UsersList.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Models\\UsersList.cs",
-              "RelativeDocumentMoniker": "Models\\UsersList.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Models\\UsersList.cs",
-              "RelativeToolTip": "Models\\UsersList.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-05T18:11:14.035Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 42,
-              "Title": "Receipt.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Models\\Receipt.cs",
-              "RelativeDocumentMoniker": "Models\\Receipt.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Models\\Receipt.cs",
-              "RelativeToolTip": "Models\\Receipt.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBEAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-22T19:42:42.323Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 43,
-              "Title": "ReceiptList.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Models\\ReceiptList.cs",
-              "RelativeDocumentMoniker": "Models\\ReceiptList.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Models\\ReceiptList.cs",
-              "RelativeToolTip": "Models\\ReceiptList.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-22T19:48:17.041Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 44,
-              "Title": "MenuItem.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Models\\MenuItem.cs",
-              "RelativeDocumentMoniker": "Models\\MenuItem.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Models\\MenuItem.cs",
-              "RelativeToolTip": "Models\\MenuItem.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T15:55:42.201Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 45,
-              "Title": "Menu.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Models\\Menu.cs",
-              "RelativeDocumentMoniker": "Models\\Menu.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Models\\Menu.cs",
-              "RelativeToolTip": "Models\\Menu.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-22T17:13:44.368Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 46,
-              "Title": "Period.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Models\\enums\\Period.cs",
-              "RelativeDocumentMoniker": "Models\\enums\\Period.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Models\\enums\\Period.cs",
-              "RelativeToolTip": "Models\\enums\\Period.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-17T13:25:41.489Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 47,
-              "Title": "DataRepository.cs",
-              "DocumentMoniker": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Data\\DataRepository.cs",
-              "RelativeDocumentMoniker": "Data\\DataRepository.cs",
-              "ToolTip": "C:\\Users\\Danil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Project_Managemant_System\\Data\\DataRepository.cs",
-              "RelativeToolTip": "Data\\DataRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-16T17:21:25.69Z"
+              "WhenOpened": "2025-11-19T19:19:03.181Z"
             }
           ]
         }
