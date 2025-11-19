@@ -1,0 +1,239 @@
+[
+  {
+    "Id": "3a2c07df-c81f-4a7d-8f22-6a507dc2fb9e",
+    "CreatedAt": "2025-11-19T19:22:48.757149+02:00",
+    "ClosedAt": "2025-11-19T20:58:25.5279107+02:00",
+    "Closed": true,
+    "Orders": [
+      {
+        "Item": {
+          "Id": "00000000-0000-0000-0000-000000000000",
+          "Name": "Item1-test",
+          "Price": 100,
+          "CostPrice": 100,
+          "Tags": [],
+          "IsBlocked": false,
+          "IsPriority": false
+        },
+        "Quantity": 30,
+        "OrderStatus": 2,
+        "StatusHistory": [
+          {}
+        ],
+        "TotalPrice": 3000
+      },
+      {
+        "Item": {
+          "Id": "00000000-0000-0000-0000-000000000000",
+          "Name": "test2-item",
+          "Price": 222,
+          "CostPrice": 100,
+          "Tags": [],
+          "IsBlocked": false,
+          "IsPriority": false
+        },
+        "Quantity": 1,
+        "OrderStatus": 2,
+        "StatusHistory": [
+          {}
+        ],
+        "TotalPrice": 222
+      }
+    ],
+    "TableNumber": 2,
+    "Waiter": {
+      "Id": "f2cd7d84-b97d-405b-bc18-447c3ff5725e",
+      "Name": "Oleg"
+    },
+    "ActualPayment": 4000
+  },
+  {
+    "Id": "d17d9265-2220-444f-9c3e-0ab777553ea6",
+    "CreatedAt": "2025-11-19T20:58:26.7115182+02:00",
+    "ClosedAt": "2025-11-19T21:34:10.8324187+02:00",
+    "Closed": true,
+    "Orders": [
+      {
+        "Item": {
+          "Id": "00000000-0000-0000-0000-000000000000",
+          "Name": "Item1-test",
+          "Price": 100,
+          "CostPrice": 100,
+          "Tags": [],
+          "IsBlocked": false,
+          "IsPriority": false
+        },
+        "Quantity": 10,
+        "OrderStatus": 2,
+        "StatusHistory": [
+          {}
+        ],
+        "TotalPrice": 1000
+      },
+      {
+        "Item": {
+          "Id": "00000000-0000-0000-0000-000000000000",
+          "Name": "test2-item",
+          "Price": 222,
+          "CostPrice": 100,
+          "Tags": [],
+          "IsBlocked": false,
+          "IsPriority": false
+        },
+        "Quantity": 38,
+        "OrderStatus": 2,
+        "StatusHistory": [
+          {}
+        ],
+        "TotalPrice": 8436
+      }
+    ],
+    "TableNumber": 7,
+    "Waiter": {
+      "Id": "f2cd7d84-b97d-405b-bc18-447c3ff5725e",
+      "Name": "Oleg"
+    },
+    "ActualPayment": 10000
+  },
+  {
+    "Id": "9f3b6b0d-d76c-4099-977b-b0a70a84c11e",
+    "CreatedAt": "2025-11-19T21:33:58.4963209+02:00",
+    "ClosedAt": "2025-11-19T23:59:38.354819+02:00",
+    "Closed": true,
+    "Orders": [
+      {
+        "Item": {
+          "Id": "00000000-0000-0000-0000-000000000000",
+          "Name": "item3-test",
+          "Price": 457,
+          "CostPrice": 320,
+          "Tags": [],
+          "IsBlocked": false,
+          "IsPriority": true
+        },
+        "Quantity": 2,
+        "OrderStatus": 2,
+        "StatusHistory": [
+          {}
+        ],
+        "TotalPrice": 914
+      },
+      {
+        "Item": {
+          "Id": "00000000-0000-0000-0000-000000000000",
+          "Name": "item2-test",
+          "Price": 77,
+          "CostPrice": 51.2,
+          "Tags": [],
+          "IsBlocked": false,
+          "IsPriority": false
+        },
+        "Quantity": 5,
+        "OrderStatus": 2,
+        "StatusHistory": [
+          {}
+        ],
+        "TotalPrice": 385
+      }
+    ],
+    "TableNumber": 5,
+    "Waiter": {
+      "Id": "f2cd7d84-b97d-405b-bc18-447c3ff5725e",
+      "Name": "\u041E\u043B\u0435\u0433"
+    },
+    "ActualPayment": 1300
+  },
+  {
+    "Id": "4d9215d7-cb91-4d8a-bc02-6ea45b55357c",
+    "CreatedAt": "2025-11-19T23:37:01.1483194+02:00",
+    "ClosedAt": "2025-11-19T23:59:46.6494573+02:00",
+    "Closed": true,
+    "Orders": [
+      {
+        "Item": {
+          "Id": "00000000-0000-0000-0000-000000000000",
+          "Name": "item1-test",
+          "Price": 300,
+          "CostPrice": 120.51,
+          "Tags": [],
+          "IsBlocked": false,
+          "IsPriority": false
+        },
+        "Quantity": 1,
+        "OrderStatus": 2,
+        "StatusHistory": [
+          {}
+        ],
+        "TotalPrice": 300
+      }
+    ],
+    "TableNumber": 10,
+    "Waiter": {
+      "Id": "b7b32172-250f-4bd9-8b65-d12570404574",
+      "Name": "\u0410\u043D\u0434\u0440?\u0439"
+    },
+    "ActualPayment": 330
+  },
+  {
+    "Id": "350c5b56-fa67-4614-be01-dda927e410aa",
+    "CreatedAt": "2025-11-19T23:37:58.7647439+02:00",
+    "ClosedAt": "2025-11-20T00:00:05.3854852+02:00",
+    "Closed": true,
+    "Orders": [
+      {
+        "Item": {
+          "Id": "00000000-0000-0000-0000-000000000000",
+          "Name": "item1-test",
+          "Price": 300,
+          "CostPrice": 120.51,
+          "Tags": [
+            {
+              "Id": "3586459a-d598-449a-b478-19dc31cc20cc",
+              "Name": "tag3-tt"
+            },
+            {
+              "Id": "ad554d7a-a05e-49b0-a3e7-d6a01448d3a1",
+              "Name": "tag2-tt"
+            }
+          ],
+          "IsBlocked": false,
+          "IsPriority": false
+        },
+        "Quantity": 6,
+        "OrderStatus": 3,
+        "StatusHistory": [
+          {}
+        ],
+        "TotalPrice": 1800
+      },
+      {
+        "Item": {
+          "Id": "00000000-0000-0000-0000-000000000000",
+          "Name": "item3-test",
+          "Price": 457,
+          "CostPrice": 320,
+          "Tags": [
+            {
+              "Id": "700fc740-b58a-4517-9023-073c7af8daf9",
+              "Name": "tag1-tt"
+            }
+          ],
+          "IsBlocked": false,
+          "IsPriority": true
+        },
+        "Quantity": 1,
+        "OrderStatus": 2,
+        "StatusHistory": [
+          {}
+        ],
+        "TotalPrice": 457
+      }
+    ],
+    "TableNumber": 6,
+    "Waiter": {
+      "Id": "b7b32172-250f-4bd9-8b65-d12570404574",
+      "Name": "\u0410\u043D\u0434\u0440?\u0439"
+    },
+    "ActualPayment": 560
+  }
+]
