@@ -28,3 +28,11 @@ C:\Users\Danil\OneDrive\Рабочий стол\Project_Managemant_System\Busine
 C:\Users\Danil\OneDrive\Рабочий стол\Project_Managemant_System\BusinessLogic\obj\Debug\net8.0\refint\BusinessLogic.dll
 C:\Users\Danil\OneDrive\Рабочий стол\Project_Managemant_System\BusinessLogic\obj\Debug\net8.0\BusinessLogic.pdb
 C:\Users\Danil\OneDrive\Рабочий стол\Project_Managemant_System\BusinessLogic\obj\Debug\net8.0\ref\BusinessLogic.dll
+C:\Users\Danil\OneDrive\Рабочий стол\Project_Managemant_System\BusinessLogic\bin\Debug\net8.0\Security.deps.json
+C:\Users\Danil\OneDrive\Рабочий стол\Project_Managemant_System\BusinessLogic\bin\Debug\net8.0\Security.runtimeconfig.json
+C:\Users\Danil\OneDrive\Рабочий стол\Project_Managemant_System\BusinessLogic\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Danil\OneDrive\Рабочий стол\Project_Managemant_System\BusinessLogic\bin\Debug\net8.0\appsettings.json
+C:\Users\Danil\OneDrive\Рабочий стол\Project_Managemant_System\BusinessLogic\bin\Debug\net8.0\Security.staticwebassets.endpoints.json
+C:\Users\Danil\OneDrive\Рабочий стол\Project_Managemant_System\BusinessLogic\bin\Debug\net8.0\Security.exe
+C:\Users\Danil\OneDrive\Рабочий стол\Project_Managemant_System\BusinessLogic\bin\Debug\net8.0\Security.dll
+C:\Users\Danil\OneDrive\Рабочий стол\Project_Managemant_System\BusinessLogic\bin\Debug\net8.0\Security.pdb
